@@ -162,7 +162,7 @@ If more shipment details and estimated costs become available, the next step wou
 ## Repository Structure
 
 ```text
-OM 621/
+Transportation-Cost-Estimation-and-Forecasting/
 ├── README.md
 ├── data/
 │   ├── Assignment_2/
@@ -188,14 +188,14 @@ OM 621/
 
 ### Python Notebook
 
-1. Download or clone the repository, preserving the OM 621 directory structure.
-2. Open `notebooks/assignment_2.ipynb` in Jupyter with the working directory set to `notebooks/`.
-3. Ensure the notebook's imported libraries are installed and the CSV path points to `../data/Assignment_2/tr_data_22_24.csv`.
-4. Run the notebook cells in order. Refined plots are exported to `../plots/`.
+1. Download or clone the repository, preserving the existing directory structure.
+2. Open ```notebooks/assignment_2.ipynb``` in Jupyter with the working directory set to ```notebooks/```.
+3. Ensure the notebook's imported libraries are installed and the CSV path points to ```../data/Assignment_2/tr_data_22_24.csv```.
+4. Run the notebook cells in order. Refined plots are exported to ```../plots/```.
 
 ### Power BI Dashboard
 
-1. Download `pbi/Assignment_3.pbix` and the three CSV files in `data/Assignment_3/`.
+1. Download ```pbi/Assignment_3.pbix``` and the three CSV files in ```data/Assignment_3/```.
 2. Open the PBIX file in Microsoft Power BI Desktop on Windows.
 3. To refresh the data, open **Transform Data → Data Source Settings → Change Source** and update the CSV paths to their local locations.
 4. Refresh the report and use the slicers and navigation buttons to explore the dashboard.
