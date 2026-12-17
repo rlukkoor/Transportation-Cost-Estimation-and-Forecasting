@@ -1,6 +1,6 @@
 # Transportation Cost Estimation and Forecasting
 
-**Rohith Lukkoor | OM 621 | California State University San Marcos | Fall 2026**
+**Rohith Lukkoor - OM 621 - California State University San Marcos - Fall 2026**
 
 ## Executive Summary
 
