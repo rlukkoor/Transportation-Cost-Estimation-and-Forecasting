@@ -105,7 +105,7 @@ Less Than Container Load had a median delay of around 60 days, compared to aroun
 
 ![Monthly invoice amounts by shipping month and transportation mode](plots/shipping_month_vs_total_invoice_amount_by_mode.png)
 
-Grouping invoice amounts by shipping month made it easier to identify seasonal patterns. Costs generally increased toward November and December and declined in January. I noticed similar patterns in the [site-level](plots/shipping_month_vs_total_invoice_amount_by_site.png) and [regional](plots/shipping_month_vs_total_invoice_amount_by_region.png) analyses. This is why I incorporated annual seasonality into the forecast. Holiday demand could be a factor, although the data does not confirm this.
+Grouping invoice amounts by shipping month made it easier to identify seasonal patterns. Costs generally increased toward November and December and declined in January. I noticed similar patterns in the [site-level](plots/shipping_month_vs_total_invoice_amount_by_site.png) and [regional](plots/shipping_month_vs_total_invoice_amount_by_region.png) analyses. In Assignment 3, I incorporated annual seasonality into the forecast. Holiday demand could be a factor, although the data does not confirm this.
 
 ## Assignment 3 — Power BI Dashboard
 
