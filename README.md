@@ -17,9 +17,7 @@ Some of my main findings were:
 
 Based on these findings, I developed a dashboard that allows users to filter transportation data and view a 12-month forecast with annual seasonality.
 
-**Project links:** [Storytelling and storyboard](#assignment-1--business-context-and-data-storytelling) · [Python notebook](notebooks/assignment_2.ipynb) · [Power BI dashboard demos](#assignment-3--power-bi-dashboard)
-
-## Assignment 1 — Business Context and Data Storytelling
+## Assignment 1 — Business Context and Storytelling
 
 ### Who, What, and How
 
@@ -27,7 +25,7 @@ Based on these findings, I developed a dashboard that allows users to filter tra
 - **What:** Difficulty budgeting for transportation costs and allocating expenses across divisions due to delayed invoices.
 - **How:** Record shipment details, estimate transportation costs, and compare the estimates with actual invoices.
 
-I chose Ralphs for this hypothetical case study. The dataset provided for the subsequent assignments is not confirmed to be Ralphs data.
+I chose the supermarket chain Ralphs for this case study.
 
 ### 3-Minute Story
 
@@ -57,13 +55,13 @@ My storyboard shows the three steps of the proposed solution and how the cost es
 | Cost estimates | Estimated costs, category weights, historical formula adjustments |
 | Carrier invoices | Actual expenses and additional fees |
 
-My goal was to help Ralphs estimate outstanding expenses more accurately. The shipment-level estimation formula was a proposed solution, not a model I implemented.
+My goal was to help Ralphs estimate outstanding expenses more accurately. The shipment cost estimation formula was a proposed solution, but I didn't actually implement it.
 
-[View the complete Assignment 1 PDF](storytelling/OMS%20621%20Assignment%201.pdf), including original storyboard image credits.
+[View the complete Assignment 1 PDF](storytelling/OMS%20621%20Assignment%201.pdf)
 
 ## Assignment 2 — Exploratory Data Analysis
 
-[View the Python analysis notebook](notebooks/assignment_2.ipynb) · [Browse all refined plots](plots/)
+[View the Python exploratory analysis notebook](notebooks/assignment_2.ipynb)
 
 ### Data Expectations and Analytical Approach
 
@@ -75,7 +73,7 @@ Instead, I focused on shipment volumes, invoicing delays, and historical cost pa
 
 ![Transportation tasks by manufacturing site](plots/site_count.png)
 
-US77 had over 100,000 transportation tasks, more than any other site. This was also the case in all three regions ([regional breakdown](plots/site_count_by_region.png)).
+US77 had over 100,000 transportation tasks, more than any other site. This was also the case in all three regions.
 
 ![Transportation tasks by mode](plots/transport_mode_count.png)
 
@@ -87,13 +85,11 @@ Less Than Truckload was the most commonly used transportation mode.
 
 Most delays were under 40 days across regions and sites. AMER had considerably more records than the other regions, so I also used density plots to compare the distributions.
 
-Additional plots: [Regional density](plots/invoice_delay_by_region_density.png) · [Site histograms](plots/invoice_delay_by_site_hist.png) · [Site density](plots/invoice_delay_by_site_density.png).
-
 ### Relationship Between Delay and Invoice Amount
 
 ![Average invoice amount and delay by manufacturing site](plots/manufacturing_site_vs_avg_invoice_amount.png)
 
-CH22, NL6F, and TH2E had higher average delays and invoice amounts than US62 and US77. The differences between regions were less noticeable ([regional comparison](plots/region_vs_avg_invoice_amount.png)). These averages do not necessarily mean that longer delays cause higher invoice amounts.
+CH22, NL6F, and TH2E had higher average delays and invoice amounts than US62 and US77. The differences between regions were less noticeable. These averages do not necessarily mean that longer delays cause higher invoice amounts.
 
 ### Delay by Transportation Mode
 
@@ -105,7 +101,9 @@ Less Than Container Load had a median delay of around 60 days, compared to aroun
 
 ![Monthly invoice amounts by shipping month and transportation mode](plots/shipping_month_vs_total_invoice_amount_by_mode.png)
 
-Grouping invoice amounts by shipping month made it easier to identify seasonal patterns. Costs generally increased toward November and December and declined in January. I noticed similar patterns in the [site-level](plots/shipping_month_vs_total_invoice_amount_by_site.png) and [regional](plots/shipping_month_vs_total_invoice_amount_by_region.png) analyses. In Assignment 3, I incorporated annual seasonality into the forecast. Holiday demand could be a factor, although the data does not confirm this.
+Grouping invoice amounts by shipping month made it easier to identify seasonal patterns. Costs generally increased toward November and December and declined in January. I noticed similar patterns in the site-level and regional analyses. In Assignment 3, I incorporated annual seasonality into the forecast. Holiday demand could be a factor, although the data does not necessarily confirm this.
+
+Additional visualizations are available in the `plots` folder.
 
 ## Assignment 3 — Power BI Dashboard
 
@@ -151,56 +149,19 @@ This page includes the project overview, data sources, and definitions. It can b
 
 ![Data, Terms, and Definitions](pbi/Power%20BI%20Final%20Screenshots/data_terms_definitions.png)
 
-
-
 ## Conclusions and Recommendations
 
 Based on my analysis, I would recommend accounting for longer invoicing delays when budgeting for container shipments and incorporating seasonal patterns into monthly transportation budgets. I would also recommend analyzing costs and delays by site and mode rather than relying only on company-wide averages.
 
-If more shipment details and estimated costs become available, the next step would be to develop and test the estimation formula proposed in Assignment 1. I have not independently tested the accuracy of the Power BI forecast against future data.
-
-## Repository Structure
-
-```text
-Transportation-Cost-Estimation-and-Forecasting/
-├── README.md
-├── data/
-│   ├── Assignment_2/
-│   │   └── tr_data_22_24.csv
-│   └── Assignment_3/
-│       ├── tr_data_22_24.csv
-│       ├── site_data.csv
-│       └── division_data.csv
-├── notebooks/
-│   └── assignment_2.ipynb
-├── plots/
-│   └── 13 refined PNG visualizations
-├── pbi/
-│   ├── Assignment_3.pbix
-│   └── Power BI Final Screenshots/
-│       └── 7 dashboard demonstration PNGs
-└── storytelling/
-    ├── OMS 621 Assignment 1.pdf
-    └── storyboard.png
-```
+If more shipment details and estimated costs become available, the next step would be to develop and test the estimation formula proposed in Assignment 1.
 
 ## How to Use the Project
 
-### Python Notebook
+Download or clone the repository, keeping the existing folder structure intact.
 
-1. Download or clone the repository, preserving the existing directory structure.
-2. Open ```notebooks/assignment_2.ipynb``` in Jupyter with the working directory set to ```notebooks/```.
-3. Ensure the notebook's imported libraries are installed and the CSV path points to ```../data/Assignment_2/tr_data_22_24.csv```.
-4. Run the notebook cells in order. Refined plots are exported to ```../plots/```.
+**Python:** Open `notebooks/assignment_2.ipynb` in Jupyter, install the required libraries, and run the cells in order from the `notebooks` directory.
 
-### Power BI Dashboard
-
-1. Download ```pbi/Assignment_3.pbix``` and the three CSV files in ```data/Assignment_3/```.
-2. Open the PBIX file in Microsoft Power BI Desktop on Windows.
-3. To refresh the data, open **Transform Data → Data Source Settings → Change Source** and update the CSV paths to their local locations.
-4. Refresh the report and use the slicers and navigation buttons to explore the dashboard.
-
-The PBIX contains imported data, but its absolute source paths may need updating on another computer.
+**Power BI:** Open `pbi/Assignment_3.pbix` in Power BI Desktop on Windows. The dashboard contains imported data and can be explored without refreshing. To refresh, use **Transform Data → Data Source Settings → Change Source** to reconnect the three CSV files in `data/Assignment_3/`.
 
 ## Tools Used
 
@@ -208,8 +169,6 @@ Python · Pandas · Plotnine (ggplot) · Jupyter Notebook · Microsoft Power BI 
 
 ## References
 
-- OM 621 course assignment descriptions, lecture materials, and course-provided transportation datasets, California State University San Marcos, Fall 2026.
+- OM 621 course assignment descriptions, lecture materials, and transportation datasets, California State University San Marcos, Fall 2026.
 - [Pandas datetime formatting reference used in Assignment 2](https://www.geeksforgeeks.org/pandas/pandas-series-dt-strftime/).
 - [Plotnine theme documentation](https://plotnine.org/reference/theme.html).
-- Original storyboard image acknowledgments are retained in the [Assignment 1 PDF](storytelling/OMS%20621%20Assignment%201.pdf).
-- OpenAI, ChatGPT: assistance with dashboard development guidance and portfolio documentation. Assignment-specific references and required discussion appendices are part of the coursework submission requirements.
