@@ -103,7 +103,7 @@ Less Than Container Load had a median delay of around 60 days, compared to aroun
 
 Grouping invoice amounts by shipping month made it easier to identify seasonal patterns. Costs generally increased toward November and December and declined in January. I noticed similar patterns in the site-level and regional analyses. In Assignment 3, I incorporated annual seasonality into the forecast. Holiday demand could be a factor, although the data does not necessarily confirm this.
 
-Additional visualizations are available in the `plots` folder.
+Additional visualizations are available in the ``plots``` folder.
 
 ## Assignment 3 — Power BI Dashboard
 
@@ -159,9 +159,9 @@ If more shipment details and estimated costs become available, the next step wou
 
 Download or clone the repository, keeping the existing folder structure intact.
 
-**Python:** Open `notebooks/assignment_2.ipynb` in Jupyter, install the required libraries, and run the cells in order from the `notebooks` directory.
+**Python:** Open ```notebooks/assignment_2.ipynb``` in Jupyter, install the required libraries, and run the cells in order from the ```notebooks``` directory.
 
-**Power BI:** Open `pbi/Assignment_3.pbix` in Power BI Desktop on Windows. The dashboard contains imported data and can be explored without refreshing. To refresh, use **Transform Data → Data Source Settings → Change Source** to reconnect the three CSV files in `data/Assignment_3/`.
+**Power BI:** Open ```pbi/Assignment_3.pbix``` in Power BI Desktop on Windows. The dashboard contains imported data and can be explored without refreshing. To refresh, use **Transform Data → Data Source Settings → Change Source** to reconnect the three CSV files in ```data/Assignment_3/```.
 
 ## Tools Used
 
